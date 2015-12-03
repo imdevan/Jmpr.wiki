@@ -1,4 +1,4 @@
-# Welcome to the Jmpr wiki!
+###  Welcome to the Jmpr wiki!
 
 
 
@@ -10,4 +10,4 @@ For information about reporting an error, check out the issues page! D:
 
 
 
-# Thanks!
+### Thanks!
