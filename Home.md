@@ -11,4 +11,4 @@ For information about reporting an error, please read up on [Submitting an Issue
   
   
 ### Thanks!  
-<img src="http://placekitten.com/g/400/400" />
+<img src=http://dreamatico.com/data_images/kitten/kitten-2.jpg />
