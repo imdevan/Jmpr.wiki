@@ -1,3 +1,3 @@
 # Contributing
 
-- (home)[]
+- [Home](https://github.com/imdevan/Jmpr/wiki)
